@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">DHANNO AI</string>
+    <string name="app_tagline">तुम्हारी Personal AI Assistant</string>
+    <string name="action_back">वापस जाएँ</string>
+    <string name="action_home">मुख्य डैशबोर्ड</string>
+    <string name="action_about">About</string>
+    <string name="action_ok">ठीक है</string>
+    <string name="action_cancel">रद्द करें</string>
+    <string name="action_delete">हटाएँ</string>
+    <string name="action_save">सहेजें</string>
+    <string name="action_send">भेजें</string>
+    <string name="action_retry">पुनः प्रयास</string>
+    <string name="action_approve">मंजूरी दें</string>
+    <string name="action_reject">अस्वीकार करें</string>
+    <string name="action_close">बंद करें</string>
+    <string name="cd_dhanno_avatar">धन्नो AI अवतार</string>
+    <string name="cd_hero_banner">धन्नो AI कमांड डेक बैनर</string>
+    <string name="cd_studio_banner">क्रिएटिव स्टूडियो बैनर</string>
+    <string name="cd_back">पिछली स्क्रीन पर जाएँ</string>
+    <string name="cd_mic">वॉइस रिकॉर्डिंग शुरू या बंद करें</string>
+    <string name="cd_attach">फाइल या फोटो जोड़ें</string>
+    <string name="cd_send">संदेश भेजें</string>
+    <string name="cd_new_chat">नई बातचीत शुरू करें</string>
+    <string name="cd_search">खोजें</string>
+    <string name="cd_emergency_stop">आपातकालीन रोक (Kill Switch)</string>
+    <string name="truth_notice_ai">Gemini AI (Firebase AI Logic) अभी जुड़ा नहीं है। यह ऑफ़लाइन स्थानीय उत्तर है — बिना API की हार्डकोड किए असली Gemini जोड़ने के लिए Firebase सेटअप सक्षम करें।</string>
+    <string name="emergency_active_banner">आपातकालीन रोक सक्रिय है — सभी ऑटो टास्क और पेपर ऑर्डर रुके हैं।</string>
+    <string name="accessibility_service_summary">वैकल्पिक, पासवर्ड-सुरक्षित सक्रिय ऐप पहचान</string>
+    <string name="accessibility_service_description">DHANNO AI केवल आपकी स्पष्ट अनुमति पर सक्रिय ऐप का नाम देखती है। यह पासवर्ड, OTP, बैंकिंग स्क्रीन या निजी टेक्स्ट नहीं पढ़ती, कोई छिपे हुए टच/जेस्चर नहीं करती और कोई स्क्रीन डेटा बाहर नहीं भेजती।</string>
+</resources>

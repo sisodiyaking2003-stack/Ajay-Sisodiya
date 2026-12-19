@@ -1,0 +1,7 @@
+<resources>
+    <color name="dhanno_bg">#FF10111B</color>
+    <color name="dhanno_surface">#FF1C1E2D</color>
+    <color name="dhanno_purple">#FF9B7BFF</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

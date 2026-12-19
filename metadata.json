@@ -1,0 +1,6 @@
+{
+  "name": "DHANNO AI",
+  "description": "Hindi-first autonomous AI command center with chat, task planner, tool workshop, voice assistant, media studios, productivity, and paper trading.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
